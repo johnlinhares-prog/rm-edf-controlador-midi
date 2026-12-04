@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se usar estes dados ou scripts, cite conforme abaixo."
+title: "RM × EDF em um controlador MIDI com STM32: dados de medição, modelo de tarefas e simulações"
+type: dataset
+authors:
+  - family-names: Linhares
+    given-names: John Percival Rodrigues
+    orcid: "https://orcid.org/0009-0005-2253-8754"
+    affiliation: "Universidade Federal do Amazonas (UFAM)"
+license: CC-BY-NC-4.0
+date-released: 2026-12-04
+keywords:
+  - Rate Monotonic
+  - Earliest Deadline First
+  - escalonamento de tempo real
+  - STM32
+  - MIDI
+  - SimSo

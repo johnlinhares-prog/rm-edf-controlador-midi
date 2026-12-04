@@ -1,0 +1,8 @@
+
+=== Conjunto didático A/B  U = 97.1%  duração = 35  abort=False
+  RM: perdidos 1/12 (DMR 8.33%)  primeira perda: ('B', 7)
+     A: liberados 7, perdidos 0, resp. máx 2, preempções 0
+     B: liberados 5, perdidos 1, resp. máx 8, preempções 5
+  EDF: perdidos 0/12 (DMR 0.00%)  primeira perda: -
+     A: liberados 7, perdidos 0, resp. máx 4, preempções 0
+     B: liberados 5, perdidos 0, resp. máx 6, preempções 2

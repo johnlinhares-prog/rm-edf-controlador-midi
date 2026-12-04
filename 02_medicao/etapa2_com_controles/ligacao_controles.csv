@@ -1,0 +1,8 @@
+pino_stm32,componente,funcao_no_traktor,mensagem_midi
+PA1 (A1),botão,Cue,nota 60
+PA2 (A2),botão,Play/Pause,nota 61
+PA5 (A5),botão,Track search: próxima faixa,nota 64
+PA6 (A6),botão,Track search: faixa anterior,nota 65
+PB1,botão (clique do encoder),Carregar a faixa,nota 72
+PB10 e PB11,encoder rotativo,Jog: busca (música parada) e pitch bend (música tocando),CC 10
+PA0 (A0),potenciômetro,Pitch,CC 5

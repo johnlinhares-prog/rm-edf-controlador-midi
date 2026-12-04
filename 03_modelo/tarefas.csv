@@ -1,0 +1,6 @@
+tarefa,funcao,C_ms_etapa1,C_ms_atual,T_ms,origem_C,origem_T
+T1,controles físicos e envio MIDI,0.184,0.448,5,"Etapa 1: soma dos máximos (8+48+128 us); atual: Etapa 2, soma dos máximos (35+285+128 us)",código (INTERVALO_PITCH_MS)
+T2,recepção de uma mensagem MIDI,0.033,0.033,1.443,Etapa 1: máximo de T2 pura,medido: 1/693 s (maior taxa de mensagens)
+T3a,título e artista,27.209,27.209,65,Etapa 1: máximo,código (TEXT_MIN_FRAME_INTERVAL_MS)
+T3b,tempo e barra de progresso,55.830,55.830,371,Etapa 1: máximo,medido: 600 s / 1.617 redesenhos (média)
+T4,pitch no visor,10.678,10.678,500,Etapa 1: máximo,código (PITCH_REFRESH_MS)

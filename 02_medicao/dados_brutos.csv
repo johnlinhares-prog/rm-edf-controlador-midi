@@ -1,0 +1,115 @@
+etapa,data,rodada,tela,rotulo_lcd,tarefa,descricao,maximo,media,unidade
+1,11/11/2026,1,1,T1 jog,T1,tempo de execução (jog),8,1,us
+1,11/11/2026,1,1,T1 botao,T1,tempo de execução (botões),46,38,us
+1,11/11/2026,1,1,T1 pitch,T1,tempo de execução (pitch),123,116,us
+1,11/11/2026,1,2,T2 poll,T2,MIDI.poll() completo,65182,6,us
+1,11/11/2026,1,2,T2 1msg,T2,"uma mensagem, com desenho no LCD",65170,69,us
+1,11/11/2026,1,2,T3 rend,T3b,redesenho de tempo e barra,55829,30250,us
+1,11/11/2026,1,3,T3 texto,T3a,quadro de título e artista,27205,24263,us
+1,11/11/2026,1,3,T4 blink,T4,decisão da piscada da barra,7,0,us
+1,11/11/2026,1,3,T4 pitch,T4,redesenho do pitch,10678,10665,us
+1,11/11/2026,1,4,LOOP,-,volta completa do laço,139497,112,us
+1,11/11/2026,1,4,msgs/s,-,mensagens MIDI por segundo,680,,msg/s
+1,11/11/2026,1,4,raj,-,maior rajada de mensagens em um poll,2,,msg
+1,11/11/2026,1,4,teste_s,-,duração do teste,600,,s
+1,11/11/2026,1,5,n T3 rend,T3b,número de execuções,1610,,-
+1,11/11/2026,1,5,n T3 texto,T3a,número de execuções,8727,,-
+1,11/11/2026,1,5,n T4 pitch,T4,número de execuções,289,,-
+1,11/11/2026,1,6,T2 pura,T2,"uma mensagem, sem desenho no LCD",30,8,us
+1,11/11/2026,1,6,T3b min ms,T3b,menor intervalo entre redesenhos,28,,ms
+1,11/11/2026,1,6,T3b pico/s,T3b,maior número de redesenhos em 1 s,14,,1/s
+1,11/11/2026,2,1,T1 jog,T1,tempo de execução (jog),8,1,us
+1,11/11/2026,2,1,T1 botao,T1,tempo de execução (botões),48,38,us
+1,11/11/2026,2,1,T1 pitch,T1,tempo de execução (pitch),128,116,us
+1,11/11/2026,2,2,T2 poll,T2,MIDI.poll() completo,65177,6,us
+1,11/11/2026,2,2,T2 1msg,T2,"uma mensagem, com desenho no LCD",65164,70,us
+1,11/11/2026,2,2,T3 rend,T3b,redesenho de tempo e barra,55830,29661,us
+1,11/11/2026,2,3,T3 texto,T3a,quadro de título e artista,27209,24115,us
+1,11/11/2026,2,3,T4 blink,T4,decisão da piscada da barra,7,0,us
+1,11/11/2026,2,3,T4 pitch,T4,redesenho do pitch,10677,10666,us
+1,11/11/2026,2,4,LOOP,-,volta completa do laço,136845,111,us
+1,11/11/2026,2,4,msgs/s,-,mensagens MIDI por segundo,693,,msg/s
+1,11/11/2026,2,4,raj,-,maior rajada de mensagens em um poll,2,,msg
+1,11/11/2026,2,4,teste_s,-,duração do teste,600,,s
+1,11/11/2026,2,5,n T3 rend,T3b,número de execuções,1674,,-
+1,11/11/2026,2,5,n T3 texto,T3a,número de execuções,8684,,-
+1,11/11/2026,2,5,n T4 pitch,T4,número de execuções,310,,-
+1,11/11/2026,2,6,T2 pura,T2,"uma mensagem, sem desenho no LCD",33,8,us
+1,11/11/2026,2,6,T3b min ms,T3b,menor intervalo entre redesenhos,28,,ms
+1,11/11/2026,2,6,T3b pico/s,T3b,maior número de redesenhos em 1 s,15,,1/s
+1,11/11/2026,3,1,T1 jog,T1,tempo de execução (jog),8,1,us
+1,11/11/2026,3,1,T1 botao,T1,tempo de execução (botões),48,38,us
+1,11/11/2026,3,1,T1 pitch,T1,tempo de execução (pitch),128,116,us
+1,11/11/2026,3,2,T2 poll,T2,MIDI.poll() completo,65183,5,us
+1,11/11/2026,3,2,T2 1msg,T2,"uma mensagem, com desenho no LCD",65171,61,us
+1,11/11/2026,3,2,T3 rend,T3b,redesenho de tempo e barra,55827,29387,us
+1,11/11/2026,3,3,T3 texto,T3a,quadro de título e artista,27208,24675,us
+1,11/11/2026,3,3,T4 blink,T4,decisão da piscada da barra,7,0,us
+1,11/11/2026,3,3,T4 pitch,T4,redesenho do pitch,10676,10666,us
+1,11/11/2026,3,4,LOOP,-,volta completa do laço,134120,112,us
+1,11/11/2026,3,4,msgs/s,-,mensagens MIDI por segundo,693,,msg/s
+1,11/11/2026,3,4,raj,-,maior rajada de mensagens em um poll,2,,msg
+1,11/11/2026,3,4,teste_s,-,duração do teste,600,,s
+1,11/11/2026,3,5,n T3 rend,T3b,número de execuções,1566,,-
+1,11/11/2026,3,5,n T3 texto,T3a,número de execuções,8726,,-
+1,11/11/2026,3,5,n T4 pitch,T4,número de execuções,276,,-
+1,11/11/2026,3,6,T2 pura,T2,"uma mensagem, sem desenho no LCD",32,8,us
+1,11/11/2026,3,6,T3b min ms,T3b,menor intervalo entre redesenhos,28,,ms
+1,11/11/2026,3,6,T3b pico/s,T3b,maior número de redesenhos em 1 s,14,,1/s
+2,03/12/2026,1,1,T1 jog,T1,tempo de execução (jog),13,1,us
+2,03/12/2026,1,1,T1 botao,T1,tempo de execução (botões),221,38,us
+2,03/12/2026,1,1,T1 pitch,T1,tempo de execução (pitch),128,116,us
+2,03/12/2026,1,2,T2 poll,T2,MIDI.poll() completo,65183,10,us
+2,03/12/2026,1,2,T2 1msg,T2,"uma mensagem, com desenho no LCD",65171,125,us
+2,03/12/2026,1,2,T3 rend,T3b,redesenho de tempo e barra,55828,28319,us
+2,03/12/2026,1,3,T3 texto,T3a,quadro de título e artista,27387,22150,us
+2,03/12/2026,1,3,T4 blink,T4,decisão da piscada da barra,7,0,us
+2,03/12/2026,1,3,T4 pitch,T4,redesenho do pitch,10678,10666,us
+2,03/12/2026,1,4,LOOP,-,volta completa do laço,122203,111,us
+2,03/12/2026,1,4,msgs/s,-,mensagens MIDI por segundo,651,,msg/s
+2,03/12/2026,1,4,raj,-,maior rajada de mensagens em um poll,3,,msg
+2,03/12/2026,1,4,teste_s,-,duração do teste,600,,s
+2,03/12/2026,1,5,n T3 rend,T3b,número de execuções,2000,,-
+2,03/12/2026,1,5,n T3 texto,T3a,número de execuções,8613,,-
+2,03/12/2026,1,5,n T4 pitch,T4,número de execuções,609,,-
+2,03/12/2026,1,6,T2 pura,T2,"uma mensagem, sem desenho no LCD",30,8,us
+2,03/12/2026,1,6,T3b min ms,T3b,menor intervalo entre redesenhos,28,,ms
+2,03/12/2026,1,6,T3b pico/s,T3b,maior número de redesenhos em 1 s,17,,1/s
+2,03/12/2026,2,1,T1 jog,T1,tempo de execução (jog),13,1,us
+2,03/12/2026,2,1,T1 botao,T1,tempo de execução (botões),285,38,us
+2,03/12/2026,2,1,T1 pitch,T1,tempo de execução (pitch),128,116,us
+2,03/12/2026,2,2,T2 poll,T2,MIDI.poll() completo,65171,4,us
+2,03/12/2026,2,2,T2 1msg,T2,"uma mensagem, com desenho no LCD",65158,51,us
+2,03/12/2026,2,2,T3 rend,T3b,redesenho de tempo e barra,55824,28114,us
+2,03/12/2026,2,3,T3 texto,T3a,quadro de título e artista,27381,22335,us
+2,03/12/2026,2,3,T4 blink,T4,decisão da piscada da barra,7,0,us
+2,03/12/2026,2,3,T4 pitch,T4,redesenho do pitch,10678,10666,us
+2,03/12/2026,2,4,LOOP,-,volta completa do laço,99592,105,us
+2,03/12/2026,2,4,msgs/s,-,mensagens MIDI por segundo,671,,msg/s
+2,03/12/2026,2,4,raj,-,maior rajada de mensagens em um poll,2,,msg
+2,03/12/2026,2,4,teste_s,-,duração do teste,600,,s
+2,03/12/2026,2,5,n T3 rend,T3b,número de execuções,1283,,-
+2,03/12/2026,2,5,n T3 texto,T3a,número de execuções,8851,,-
+2,03/12/2026,2,5,n T4 pitch,T4,número de execuções,695,,-
+2,03/12/2026,2,6,T2 pura,T2,"uma mensagem, sem desenho no LCD",31,8,us
+2,03/12/2026,2,6,T3b min ms,T3b,menor intervalo entre redesenhos,28,,ms
+2,03/12/2026,2,6,T3b pico/s,T3b,maior número de redesenhos em 1 s,16,,1/s
+2,03/12/2026,3,1,T1 jog,T1,tempo de execução (jog),35,1,us
+2,03/12/2026,3,1,T1 botao,T1,tempo de execução (botões),233,38,us
+2,03/12/2026,3,1,T1 pitch,T1,tempo de execução (pitch),128,116,us
+2,03/12/2026,3,2,T2 poll,T2,MIDI.poll() completo,65175,5,us
+2,03/12/2026,3,2,T2 1msg,T2,"uma mensagem, com desenho no LCD",65163,64,us
+2,03/12/2026,3,2,T3 rend,T3b,redesenho de tempo e barra,55826,28233,us
+2,03/12/2026,3,3,T3 texto,T3a,quadro de título e artista,27392,22318,us
+2,03/12/2026,3,3,T4 blink,T4,decisão da piscada da barra,7,0,us
+2,03/12/2026,3,3,T4 pitch,T4,redesenho do pitch,10677,10665,us
+2,03/12/2026,3,4,LOOP,-,volta completa do laço,144802,106,us
+2,03/12/2026,3,4,msgs/s,-,mensagens MIDI por segundo,659,,msg/s
+2,03/12/2026,3,4,raj,-,maior rajada de mensagens em um poll,2,,msg
+2,03/12/2026,3,4,teste_s,-,duração do teste,600,,s
+2,03/12/2026,3,5,n T3 rend,T3b,número de execuções,1398,,-
+2,03/12/2026,3,5,n T3 texto,T3a,número de execuções,8843,,-
+2,03/12/2026,3,5,n T4 pitch,T4,número de execuções,737,,-
+2,03/12/2026,3,6,T2 pura,T2,"uma mensagem, sem desenho no LCD",30,8,us
+2,03/12/2026,3,6,T3b min ms,T3b,menor intervalo entre redesenhos,28,,ms
+2,03/12/2026,3,6,T3b pico/s,T3b,maior número de redesenhos em 1 s,17,,1/s

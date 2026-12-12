@@ -10,8 +10,14 @@ Saidas (na mesma pasta do script):
   resultados_tarefas.csv  - por cenario, politica e tarefa
   resultados_resumo.csv   - por cenario e politica (DMR global)
   resultados_ruptura.csv  - utilizacao de ruptura de cada politica
-Uso:  python rodar_cenarios.py
+  resultados_sensibilidade_janela.csv - DMR global do S6 com janelas de 3 s e 30 s
+                                        (so com --sensibilidade)
+Uso:
+  python rodar_cenarios.py                  # janela de 30 s (resultados do artigo)
+  python rodar_cenarios.py --janela 3       # mesma execucao com janela de 3 s
+  python rodar_cenarios.py --sensibilidade  # tambem roda o S6 com 3 s e 30 s
 """
+import argparse
 import csv
 import os
 import sys
@@ -76,14 +82,37 @@ def simular(fator, classe, duracao_us=DURACAO_US):
     return linhas
 
 
-def sem_perdas(fator, classe):
-    r = simular(fator, classe)
+def sem_perdas(fator, classe, duracao_us=DURACAO_US):
+    r = simular(fator, classe, duracao_us)
     return all(v["perdidos"] == 0 for v in r.values())
 
 
+def sensibilidade_janela():
+    """Teste de sensibilidade do artigo: S6 (120%) com janelas de 3 s e 30 s."""
+    fator = 1.20 / U0
+    with open(os.path.join(PASTA, "resultados_sensibilidade_janela.csv"), "w", newline="", encoding="utf-8") as f4:
+        w4 = csv.writer(f4, delimiter=";")
+        w4.writerow(["cenario", "janela_s", "politica", "liberados", "perdidos", "DMR_%"])
+        for janela_s in (3, 30):
+            for pol, classe in POLITICAS:
+                r = simular(fator, classe, janela_s * 1_000_000)
+                tl = sum(v["liberados"] for v in r.values())
+                tp = sum(v["perdidos"] for v in r.values())
+                w4.writerow(["S6", janela_s, pol, tl, tp, f"{100.0*tp/tl:.2f}"])
+                print(f"Sensibilidade S6 janela={janela_s:2d} s  {pol:3s}  DMR {100.0*tp/tl:.2f}%")
+                sys.stdout.flush()
+
+
 def main():
+    ap = argparse.ArgumentParser(description="RM x EDF no SimSo")
+    ap.add_argument("--janela", type=float, default=DURACAO_US / 1_000_000,
+                    help="janela de simulacao em segundos (padrao: 30)")
+    ap.add_argument("--sensibilidade", action="store_true",
+                    help="roda tambem o S6 com janelas de 3 s e 30 s")
+    args = ap.parse_args()
+    duracao = int(args.janela * 1_000_000)
     t0 = time.time()
-    print(f"U base = {U0*100:.2f}%  janela = {DURACAO_US/1000:.0f} ms")
+    print(f"U base = {U0*100:.2f}%  janela = {duracao/1_000_000:g} s")
     with open(os.path.join(PASTA, "resultados_tarefas.csv"), "w", newline="", encoding="utf-8") as f1, \
          open(os.path.join(PASTA, "resultados_resumo.csv"), "w", newline="", encoding="utf-8") as f2:
         w1 = csv.writer(f1, delimiter=";")
@@ -95,7 +124,7 @@ def main():
             fator = 1.0 if u_alvo is None else u_alvo / U0
             u = U0 * fator * 100
             for pol, classe in POLITICAS:
-                r = simular(fator, classe)
+                r = simular(fator, classe, duracao)
                 tl = sum(v["liberados"] for v in r.values())
                 tp = sum(v["perdidos"] for v in r.values())
                 for tn, v in r.items():
@@ -114,16 +143,18 @@ def main():
         w3.writerow(["politica", "utilizacao_de_ruptura_%"])
         for pol, classe in POLITICAS:
             lo, hi = 50, 130          # lo: sem perdas; hi: com perdas
-            if not sem_perdas(lo / 100 / U0, classe) or sem_perdas(hi / 100 / U0, classe):
+            if not sem_perdas(lo / 100 / U0, classe, duracao) or sem_perdas(hi / 100 / U0, classe, duracao):
                 print(f"{pol}: intervalo de busca inadequado"); continue
             while hi - lo > 1:
                 mid = (lo + hi) // 2
-                if sem_perdas(mid / 100 / U0, classe):
+                if sem_perdas(mid / 100 / U0, classe, duracao):
                     lo = mid
                 else:
                     hi = mid
             w3.writerow([pol, lo])
             print(f"Ruptura {pol}: {lo}% (perde a partir de {hi}%)")
+    if args.sensibilidade:
+        sensibilidade_janela()
     print(f"Concluido em {time.time()-t0:.0f} s. Arquivos CSV salvos em: {PASTA}")
 
 

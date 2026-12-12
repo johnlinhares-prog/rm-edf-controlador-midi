@@ -1,2 +1,3 @@
 # Python 3.13
 simso==0.8.5
+zombie-imp  # o SimSo usa o modulo imp, removido no Python 3.12+

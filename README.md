@@ -46,6 +46,7 @@ python 03_modelo/limites_e_rta.py
 # 2) Simulações no SimSo (Python 3.13)
 pip install -r 04_simulacao/requirements.txt
 python 04_simulacao/rodar_cenarios.py      # gera os CSV em 04_simulacao/
+python 04_simulacao/rodar_cenarios.py --sensibilidade   # também roda o S6 com janelas de 3 s e 30 s
 
 # 3) Validação com o conjunto didático A/B
 python 05_validacao/simulador_referencia.py
